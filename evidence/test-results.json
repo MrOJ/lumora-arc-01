@@ -1,0 +1,16 @@
+{
+  "exitCodes": {
+    "sw_vers": 0,
+    "uname -m": 0,
+    "node -v": 0,
+    "npm -v": 0,
+    "npm ci --no-audit --no-fund": 0,
+    "npm run build": 0,
+    "npm test": 0,
+    "npm run test:e2e": 0
+  },
+  "previewHTTP": 200,
+  "identicalBuild": true,
+  "bytes": 533555,
+  "sha256": "d7338854d3ce2a9ddddef4d7e85398a07aadcbac98c07a66003a5fee565be739"
+}

@@ -1,0 +1,56 @@
+{
+  "browser": "159.0.8154.113",
+  "runs": [
+    {
+      "width": 1440,
+      "height": 900,
+      "touch": false,
+      "triangles": 19870,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "materialPixels": [
+        64940,
+        18916,
+        69437
+      ],
+      "litPixels": 55867,
+      "samples": 165,
+      "meanFPS": 60,
+      "reset": true,
+      "gestures": "drag + wheel"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "touch": true,
+      "triangles": 19870,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "materialPixels": [
+        47305,
+        13983,
+        50750
+      ],
+      "litPixels": 31447,
+      "samples": 165,
+      "meanFPS": 60,
+      "reset": true,
+      "gestures": "one-finger rotation + pinch"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "triangles": 19870,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "materialPixels": [
+        14571,
+        4221,
+        15767
+      ],
+      "litPixels": 10589,
+      "samples": 165,
+      "meanFPS": 60,
+      "reset": true,
+      "gestures": "one-finger rotation + pinch"
+    }
+  ]
+}

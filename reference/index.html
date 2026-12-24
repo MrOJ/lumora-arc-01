@@ -1,49 +1,67 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#edeae5">
-<title>Arc 01 · LUMORA 折臂台灯</title>
-<link rel="icon" href="data:,">
-</head>
-<body>
-<main>
-<section id="stage" aria-label="折臂台灯三维展示">
-<canvas id="product" aria-label="拖动旋转，滚轮或双指缩放"></canvas>
-<header>
-<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M3 30 15 5h7L10 30z M17 30 26 11l4 8-5 11z"/></svg>LUMORA</div>
-<div class="tools">
-<button id="night" class="round" aria-label="切换夜景" title="切换日夜环境"></button>
-<button id="expand" class="round" aria-label="进入大图" title="大图模式"></button>
-</div>
-</header>
-<div id="fallback" hidden>请使用支持 WebGL 2 的浏览器并开启图形加速，重新载入页面。</div>
-<div class="dock">
-<nav id="views" aria-label="观察角度"></nav>
-<button class="round" id="spin" aria-label="自动旋转" title="自动旋转"></button>
-</div>
-<div class="hint">拖动旋转　·　<span>滚轮缩放</span></div>
-</section>
-<aside>
-<div class="config">
-<div class="title">
-<div><h1>Arc 01</h1><p>可调式折臂台灯</p></div>
-<button id="power" aria-label="电源"></button>
-</div>
-<div class="row"><h2>机身配色</h2><output id="colorName"></output></div>
-<div id="paints" class="choices"></div>
-<h2>表面材质</h2>
-<div id="materials" class="seg"></div>
-<div id="tabs"><button id="lightTab">灯光</button><button id="poseTab">姿态</button></div>
-<section id="lighting">
-<div id="presets" class="choices"></div>
-<div id="lightRanges"></div>
-</section>
-<section id="pose" hidden></section>
-<button id="reset">恢复默认设置</button>
-</div>
-</aside>
-</main>
-<script type="module" src="/src/main.ts"></script>
-</body></html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#edeae5" />
+    <title>Arc 01 · LUMORA 折臂台灯</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <main>
+      <section id="stage" aria-label="折臂台灯三维展示">
+        <canvas id="product" aria-label="拖动旋转，滚轮或双指缩放"></canvas>
+        <header>
+          <div class="brand">
+            <svg
+              width="34"
+              height="34"
+              viewBox="0 0 36 36"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3.2"
+            >
+              <path d="M3 30 15 5h7L10 30z M17 30 26 11l4 8-5 11z" /></svg
+            >LUMORA
+          </div>
+          <div class="tools">
+            <button id="night" class="round" aria-label="切换夜景" title="切换日夜环境"></button>
+            <button id="expand" class="round" aria-label="进入大图" title="大图模式"></button>
+          </div>
+        </header>
+        <div id="fallback" hidden>请使用支持 WebGL 2 的浏览器并开启图形加速，重新载入页面。</div>
+        <div class="dock">
+          <nav id="views" aria-label="观察角度"></nav>
+          <button class="round" id="spin" aria-label="自动旋转" title="自动旋转"></button>
+        </div>
+        <div class="hint">拖动旋转　·　<span>滚轮缩放</span></div>
+      </section>
+      <aside>
+        <div class="config">
+          <div class="title">
+            <div>
+              <h1>Arc 01</h1>
+              <p>可调式折臂台灯</p>
+            </div>
+            <button id="power" aria-label="电源"></button>
+          </div>
+          <div class="row">
+            <h2>机身配色</h2>
+            <output id="colorName"></output>
+          </div>
+          <div id="paints" class="choices"></div>
+          <h2>表面材质</h2>
+          <div id="materials" class="seg"></div>
+          <div id="tabs"><button id="lightTab">灯光</button><button id="poseTab">姿态</button></div>
+          <section id="lighting">
+            <div id="presets" class="choices"></div>
+            <div id="lightRanges"></div>
+          </section>
+          <section id="pose" hidden></section>
+          <button id="reset">恢复默认设置</button>
+        </div>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 export default defineConfig({
-  base:'./',
-  build:{modulePreload:false,chunkSizeWarningLimit:800},
-  server:{fs:{allow:['..']}}
+  base: './',
+  build: { modulePreload: false, chunkSizeWarningLimit: 800 },
+  server: { fs: { allow: ['..'] } },
 })

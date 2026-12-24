@@ -1,0 +1,74 @@
+$ sw_vers
+ProductName:		macOS
+ProductVersion:		27.3.1
+BuildVersion:		26C91
+
+exit 0
+$ uname -m
+arm64
+
+exit 0
+$ node -v
+v26.13.1
+
+exit 0
+$ npm -v
+11.20.0
+
+exit 0
+$ npm ci --no-audit --no-fund
+
+added 53 packages in 1s
+npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.27.7 (postinstall: node install.js)
+npm warn install-scripts   fsevents@2.3.3 (install: (install scripts present))
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+exit 0
+$ npm run build
+
+> lumora-arc-01@1.0.0 build
+> tsc --noEmit && vite build && node inline.mjs
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 13 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  2.57 kB │ gzip:   1.14 kB
+dist/assets/index-G1fRPt7V.js  529.95 kB │ gzip: 135.38 kB
+✓ built in 397ms
+
+exit 0
+$ npm test
+
+> lumora-arc-01@1.0.0 test
+> vitest run
+
+
+ RUN  v4.0.18 <clean-root>/reference
+
+ ✓ tests/config.test.ts (5 tests) 17ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  11:03:25
+   Duration  159ms (transform 25ms, setup 0ms, import 43ms, tests 17ms, environment 0ms)
+
+
+exit 0
+$ npm run test:e2e
+
+> lumora-arc-01@1.0.0 test:e2e
+> node tests/browser.mjs
+
+Chrome 159.0.8154.113
+{"width":1440,"height":900,"touch":false,"triangles":19870,"webgl":"WebGL 2.0 (OpenGL ES 3.0 Chromium)","materialPixels":[64940,18916,69437],"litPixels":55867,"samples":165,"meanFPS":60,"reset":true,"gestures":"drag + wheel"}
+{"width":1024,"height":768,"touch":true,"triangles":19870,"webgl":"WebGL 2.0 (OpenGL ES 3.0 Chromium)","materialPixels":[47305,13983,50750],"litPixels":31447,"samples":165,"meanFPS":60,"reset":true,"gestures":"one-finger rotation + pinch"}
+{"width":390,"height":844,"touch":true,"triangles":19870,"webgl":"WebGL 2.0 (OpenGL ES 3.0 Chromium)","materialPixels":[14571,4221,15767],"litPixels":10589,"samples":165,"meanFPS":60,"reset":true,"gestures":"one-finger rotation + pinch"}
+page errors 0 external requests 0
+
+exit 0
+$ npm run preview -- --host 127.0.0.1 --port 4173 --strictPort
+GET / 200, response bytes match dist/index.html. Preview server stopped by verifier.
