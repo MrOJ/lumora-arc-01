@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660">
+<title>Arc 01 · 构造及表面色彩草图</title>
+<rect width="1000" height="660" fill="#f5f2eb"/>
+<g font-family="system-ui,sans-serif" fill="#2c2926">
+<text x="58" y="70" font-size="21" letter-spacing="6">LUMORA</text><text x="54" y="137" font-size="56">Arc 01</text>
+<text x="58" y="179" font-size="18">折臂台灯　/　构造与表面</text>
+<path d="M269 562Q100 545 192 579T47 603" stroke="#25231f" stroke-width="5" fill="none"/>
+<g stroke="#472a24" stroke-width="2" fill="#c95b35">
+<ellipse cx="344" cy="565" rx="108" ry="24" fill="#302e2a"/>
+<path d="M236 542v18a108 24 0 0 0 216 0v-18Z"/>
+<ellipse cx="344" cy="542" rx="108" ry="24" fill="#e07a55"/>
+<path d="M305 537v-41h24v41Z"/>
+<path d="M318 497L175 217L467 100" stroke-width="24" fill="none"/>
+<path d="M318 497L175 217L467 100" stroke-width="19" stroke="#c95b35" fill="none"/>
+<path d="M335 490L198 227L456 122" fill="none" stroke="#927c63" stroke-width="5"/>
+<circle cx="318" cy="497" r="19"/><circle cx="175" cy="217" r="19"/><circle cx="467" cy="100" r="19"/>
+<g fill="#d3b284"><circle cx="318" cy="497" r="8"/><circle cx="175" cy="217" r="8"/><circle cx="467" cy="100" r="8"/></g>
+<g transform="translate(467 100) rotate(-18)">
+<rect x="-12" y="18" width="24" height="18"/>
+<path d="M-96 133Q-94 29 0 32Q94 29 96 133Z"/>
+<ellipse cy="133" rx="96" ry="16" fill="#ffdfaa"/>
+</g></g>
+<g stroke="#938b80" fill="none"><path d="M491 100H705M568 165H705M548 213L624 257H705M260 322L490 347H705M391 542L519 471H705"/></g>
+<g font-size="17"><text x="723" y="106">黄铜轴帽 / 阻尼关节</text><text x="723" y="171">旋压圆顶灯罩</text><text x="723" y="263">内置磨砂扩散板</text><text x="723" y="353">平行支撑杆</text><text x="723" y="477">圆盘底座 / 防滑垫</text></g>
+<g transform="translate(666 576)"><circle r="22" fill="#c95b35"/><circle cx="70" r="22" fill="#ede9de" stroke="#ccc"/><circle cx="140" r="22" fill="#282b30"/><circle cx="210" r="22" fill="#8a9c84"/></g></g></svg>

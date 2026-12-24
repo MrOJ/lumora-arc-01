@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="650" viewBox="0 0 1150 650">
+<title>Arc 01 · 工程三视图，示意尺寸以毫米标注</title>
+<rect width="1150" height="650" fill="#f7f5ee"/>
+<g fill="none" stroke="#334757" stroke-width="2">
+<path d="M155 550h180v-20H155zM201 530v-28L74 253l223-90" stroke-width="5"/>
+<circle cx="201" cy="502" r="16"/><circle cx="74" cy="253" r="16"/><circle cx="297" cy="163" r="16"/>
+<path transform="translate(297 163) rotate(-18)" d="M-10 16v12h20V16M-80 113Q-80 28 0 28T80 113Z"/>
+<path d="M505 550h180v-20H505zM585 530V163h20v367M515 276Q515 191 595 191T675 276Z"/>
+<rect x="575" y="488" width="40" height="28"/><rect x="575" y="240" width="40" height="27"/><rect x="575" y="149" width="40" height="28"/>
+<circle cx="927" cy="350" r="90"/><path d="M883 350H756M756 340h260"/><ellipse cx="1052" cy="350" rx="76" ry="80"/>
+<g stroke="#c95b35" stroke-width="1"><path d="M155 575h180M155 555v30M335 555v30M50 240L283 146M48 263L178 516M495 550v-20M430 95v500M725 95v500M835 462h184"/></g></g>
+<g font-family="system-ui,sans-serif" fill="#283945" font-size="17"><text x="40" y="50" font-size="24">ARC 01　正投影视图 / mm</text><text x="139" y="618">正面　Ø180 × 20</text><text x="509" y="618">侧面　转轴 Ø32</text><text x="844" y="618">俯视　灯罩 Ø160 × 85</text><text x="62" y="400">280</text><text x="140" y="170">240</text></g></svg>

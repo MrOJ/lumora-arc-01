@@ -1,0 +1,17 @@
+{
+  "name": "lumora-arc-01",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build && node inline.mjs",
+    "dev": "vite",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "node tests/browser.mjs"
+  },
+  "dependencies":{"three":"0.180.0"},
+  "devDependencies":{
+    "@types/three":"0.180.0","typescript":"5.9.3","vite":"7.3.1","playwright-core":"1.56.1","vitest":"4.0.18","pngjs":"7.0.0"
+  }
+}

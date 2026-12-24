@@ -1,0 +1,6 @@
+[
+ {"name":"休闲","kelvin":2700,"brightness":35},
+ {"name":"阅读","kelvin":4000,"brightness":70},
+ {"name":"工作","kelvin":5500,"brightness":90},
+ {"name":"冷白","kelvin":6500,"brightness":100}
+]

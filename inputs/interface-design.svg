@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="710" viewBox="0 0 1200 710">
+<title>桌面与移动端布局线框</title><rect width="1200" height="710" fill="#eeeae2"/>
+<g fill="white" stroke="#cbc6bc"><rect x="25" y="42" width="830" height="581" rx="12"/><rect x="900" y="42" width="265" height="625" rx="17"/></g>
+<path fill="#e4dfd5" d="M26 112h537v502H26zM901 98h263v250H901z"/>
+<g stroke="#c95b35" stroke-width="11" fill="none"><path d="M202 476h116M245 470L149 240L339 166l29 70M312 253l111-33"/><path d="M1001 305h66M1020 300l-46-126 109-36 16 40M1070 190l56-17"/></g>
+<g font-family="system-ui" font-size="16" fill="#292621"><text x="52" y="84" letter-spacing="3">LUMORA</text><text x="667" y="84">日 / 夜　　大图</text>
+<text x="161" y="578">视角选择　　　自动旋转</text>
+<text x="594" y="180" font-size="36">Arc 01</text><text x="594" y="240">产品配色　●　●　●　●</text><text x="594" y="298">哑光　　金属　　陶瓷</text><text x="594" y="375">灯光 / 姿态　　　　开关</text><text x="594" y="417">场景预设</text><text x="594" y="455">色温　━━━━━●━━</text><text x="594" y="501">亮度　━━●━━━━━</text><text x="666" y="580">恢复默认</text>
+<text x="919" y="78">LUMORA　　　环境　大图</text><text x="920" y="390">Arc 01　　　　电源开关</text><text x="920" y="454">配色与材质</text><text x="920" y="511">灯光 / 姿态</text><text x="920" y="568">参数滑块</text><text x="920" y="634">恢复默认</text></g></svg>

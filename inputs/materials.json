@@ -1,0 +1,5 @@
+[
+ {"name":"哑光烤漆","metalness":0.1,"roughness":0.72},
+ {"name":"拉丝金属","metalness":0.95,"roughness":0.32},
+ {"name":"亮面陶瓷","metalness":0,"roughness":0.18}
+]
