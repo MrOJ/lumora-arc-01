@@ -1,5 +1,5 @@
 {
  "unit":"mm","baseDiameter":180,"baseHeight":20,"hingeDiameter":32,"lower":280,"upper":240,
  "shadeDiameter":160,"shadeHeight":85,"pivotHeight":48,
- "angles":{"lower":[14,38,27],"upper":[51,80,68],"head":[-8,38,18]}
+ "angles":{"lower":[14,38,27],"upper":[57,80,68],"head":[5,38,18]}
 }
